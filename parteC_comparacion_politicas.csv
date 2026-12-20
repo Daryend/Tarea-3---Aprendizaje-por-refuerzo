@@ -1,0 +1,7 @@
+﻿,Ganancia media por episodio (USD)
+Aleatoria,-15.7
+Fija (pedir 4 siempre),83.0
+"Heurística (si stock+camino<14, pedir 16)",425.5
+Q-Learning (recompensa completa),408.7
+SARSA (recompensa completa),345.7
+Q-Learning con recompensa 'solo ventas',-409.9
